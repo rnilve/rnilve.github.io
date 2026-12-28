@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ronny Nilve | Desarrollador Backend e Integraciones</title>
+<meta name="description" content="Portafolio de Ronny Nilve, ingeniero en sistemas especializado en backend e integraciones con .NET y AWS.">
+<style>
+  :root { --fondo:#f7f8f6; --texto:#1c2622; --suave:#56635d; --linea:#d5dbd7; --acento:#0b6b4f; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fondo:#121816; --texto:#e8edea; --suave:#a3b0aa; --linea:#2d3834; --acento:#6fd3ae; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fondo); color:var(--texto); font:17px/1.6 system-ui, sans-serif; overflow-wrap:break-word; }
+  main { max-width:920px; margin:0 auto; padding:64px 20px; }
+  h1 { font-size:clamp(2.4rem, 8vw, 4rem); line-height:1.05; letter-spacing:-.02em; margin:0 0 12px; }
+  h2 { font-size:1.6rem; line-height:1.2; margin:64px 0 20px; }
+  h3 { font-size:1.2rem; line-height:1.35; margin:0 0 4px; }
+  p { margin:0 0 12px; max-width:68ch; }
+  a { color:var(--acento); text-underline-offset:3px; }
+  a:focus-visible { outline:2px solid var(--acento); outline-offset:3px; }
+  .rol { font-size:1.2rem; color:var(--suave); }
+  .enlaces { display:flex; flex-wrap:wrap; gap:8px 24px; margin-top:20px; }
+  .enlaces a { padding:6px 0; }
+  .fila { border-top:1px solid var(--linea); padding:24px 0; }
+  .meta { color:var(--suave); font-size:.95rem; }
+  .fila p:last-child { margin-bottom:0; }
+  dl { margin:0; }
+  dt { font-weight:650; }
+  dd { margin:0; }
+  @media (min-width:720px) {
+    .fila { display:grid; grid-template-columns:260px 1fr; gap:32px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Ronny Nilve</h1>
+    <p class="rol">Desarrollador backend e integraciones. Riobamba, Ecuador.</p>
+    <p>Soy ingeniero en sistemas con más de 4 años de experiencia conectando sistemas de banca, sector financiero y comercio electrónico. Trabajo sobre todo con .NET y AWS, y cuido que las integraciones sigan funcionando cuando algo falla.</p>
+    <nav class="enlaces" aria-label="Contacto">
+      <a href="mailto:rnilve.nilve@gmail.com">rnilve.nilve@gmail.com</a>
+      <a href="https://www.linkedin.com/in/ronny-nilve">LinkedIn</a>
+      <a href="https://github.com/rnilve">GitHub</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Proyectos</h2>
+
+    <article class="fila">
+      <div>
+        <h3>Programa de beneficios para banca</h3>
+        <p class="meta">Net-By &amp; PPM, 2026</p>
+      </div>
+      <div>
+        <p><strong>Problema:</strong> conectar un mismo programa de beneficios con bancos de El Salvador, Guatemala y Costa Rica.</p>
+        <p><strong>Mi trabajo:</strong> integraciones multi-tenant, contratos de API con OpenAPI y comunicación asíncrona entre microservicios. Implementé reintentos, circuit breaker, eventos de compensación y límites de tráfico.</p>
+        <p class="meta">.NET 10, MassTransit, AWS SNS/SQS, Polly, Ocelot, Redis, Terraform</p>
+      </div>
+    </article>
+
+    <article class="fila">
+      <div>
+        <h3>Integraciones de comercio electrónico</h3>
+        <p class="meta">Defontana, Chile, 2025 a 2026</p>
+      </div>
+      <div>
+        <p><strong>Problema:</strong> procesar en tiempo real las ventas y órdenes de Shopify, Mercado Libre, Jumpseller y Tienda Nube.</p>
+        <p><strong>Mi trabajo:</strong> recepción de webhooks, sincronización serverless e idempotencia para evitar duplicados en stock, precios y transacciones.</p>
+        <p class="meta">.NET, AWS Lambda, API Gateway, DynamoDB</p>
+      </div>
+    </article>
+
+    <article class="fila">
+      <div>
+        <h3>Recaudación y canales digitales</h3>
+        <p class="meta">Cooperativa de Ahorro y Crédito Riobamba, desde 2022</p>
+      </div>
+      <div>
+        <p><strong>Problema:</strong> conectar los canales web y móvil con el core financiero y facilitar el cobro de servicios.</p>
+        <p><strong>Mi trabajo:</strong> integración con los municipios de Riobamba y Guano para pagos municipales, con la red Facilito y con el buró de crédito. También una aplicación móvil de recaudación en campo.</p>
+        <p class="meta">.NET 8, React Native, SQL Server, JWT</p>
+      </div>
+    </article>
+
+    <article class="fila">
+      <div>
+        <h3>ERP corporativo</h3>
+        <p class="meta">MACONSA, Guayaquil, 2021 a 2024</p>
+      </div>
+      <div>
+        <p><strong>Problema:</strong> reunir ventas, compras, recursos humanos, contabilidad, inventario y clientes en un solo sistema.</p>
+        <p><strong>Mi trabajo:</strong> lideré el desarrollo e integré el ERP con el SRI para emitir y autorizar comprobantes electrónicos.</p>
+        <p class="meta">Node.js, React, PostgreSQL</p>
+      </div>
+    </article>
+
+    <article class="fila">
+      <div>
+        <h3>Facturación electrónica para pymes</h3>
+        <p class="meta">Proyecto independiente</p>
+      </div>
+      <div>
+        <p>Sistema de facturación electrónica, inventario, compras, ventas y reportes para pequeñas y medianas empresas.</p>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <h2>Tecnologías</h2>
+    <dl>
+      <div class="fila"><dt>Backend</dt><dd>.NET 8 y 10, Node.js, Clean Architecture, pruebas unitarias</dd></div>
+      <div class="fila"><dt>Integración y mensajería</dt><dd>REST, OpenAPI, webhooks, RabbitMQ, MassTransit, AWS SNS/SQS</dd></div>
+      <div class="fila"><dt>Nube e infraestructura</dt><dd>AWS Lambda, API Gateway, DynamoDB, CloudWatch, Terraform, Docker</dd></div>
+      <div class="fila"><dt>Bases de datos</dt><dd>PostgreSQL, SQL Server, Oracle, MongoDB, Redis</dd></div>
+      <div class="fila"><dt>Seguridad</dt><dd>Keycloak, JWT, IAM</dd></div>
+      <div class="fila"><dt>Frontend y móvil</dt><dd>Angular, React, Next.js, React Native</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Formación</h2>
+    <div class="fila">
+      <h3>Ingeniero en Sistemas Informáticos</h3>
+      <p>Escuela Superior Politécnica de Chimborazo, 2015 a 2021</p>
+    </div>
+    <div class="fila">
+      <h3>Maestría en Tecnologías de la Información (egresado)</h3>
+      <p>Escuela de Postgrado Newman, Perú, 2021 a 2022</p>
+    </div>
+    <div class="fila">
+      <h3>AWS Cloud Practitioner</h3>
+      <p>Curso oficial, 2025</p>
+    </div>
+    <div class="fila">
+      <h3>Idiomas</h3>
+      <p>Español nativo, inglés intermedio</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>
